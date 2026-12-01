@@ -62,7 +62,7 @@
 .contact-method-whatsapp { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: 22px; align-items: center; padding-bottom: 0; }
 .contact-method-whatsapp p { max-width: 22ch; margin: 0; color: #637988; font-size: 15px; }
 .contact-qr-window { position: relative; width: 205px; aspect-ratio: 1; overflow: hidden; border: 1px solid #e4edf2; border-radius: 10px; background: #fff; }
-.contact-qr-window img { position: absolute; top: 50%; left: 50%; width: 215%; height: auto; max-width: none; transform: translate(-50%, -50%); }
+.contact-qr-window img { position: absolute; top: calc(50% - 51px); left: 50%; width: 215%; height: auto; max-width: none; transform: translate(-50%, -50%); }
 
 @media (max-width: 800px) {
   .contact-page { padding: 125px 24px 85px; }
