@@ -61,6 +61,9 @@
 .contact-email:hover { color: #087fcb; }
 .contact-method-whatsapp { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: 22px; align-items: center; padding-bottom: 0; }
 .contact-method-whatsapp p { max-width: 22ch; margin: 0; color: #637988; font-size: 15px; }
+.contact-whatsapp-link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-top: 14px; border-bottom: 1px solid #0099ff; color: #087fcb; font-size: 15px; font-weight: 700; }
+.contact-whatsapp-link:hover, .contact-whatsapp-link:focus-visible { color: #005d99; border-bottom-color: currentColor; }
+.contact-whatsapp-link span { font-size: 20px; line-height: 1; }
 .contact-qr-window { position: relative; width: 205px; aspect-ratio: 1; overflow: hidden; border: 1px solid #e4edf2; border-radius: 10px; background: #fff; }
 .contact-qr-window img { position: absolute; top: calc(50% - 51px); left: 50%; width: 215%; height: auto; max-width: none; transform: translate(-50%, -50%); }
 
