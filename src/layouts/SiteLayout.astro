@@ -1,6 +1,7 @@
 ---
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
+import WhatsAppFloat from '../components/WhatsAppFloat.astro';
 import '../styles/site.css';
 
 interface Props {
@@ -29,6 +30,12 @@ const {
     <meta name="description" content={description} />
     <link rel="icon" type="image/png" href="/media/brand/logo-icon.png" />
     <title>{title} | YH</title>
+    <script is:inline>
+      window.okkiConfigs = window.okkiConfigs || [];
+      function okkiAdd() { okkiConfigs.push(arguments); }
+      okkiAdd('analytics', { siteId: '585794-35006', gId: '' });
+    </script>
+    <script is:inline async src="https://tfile.xiaoman.cn/okki/analyze.js?id=585794-35006-"></script>
     <slot name="head" />
   </head>
   <body class:list={{ 'page-home': home, 'page-news-landing': newsLanding, 'page-light-landing': newsLanding || lightLanding }}>
@@ -37,6 +44,7 @@ const {
       <slot />
     </main>
     <SiteFooter />
+    <WhatsAppFloat />
     <script>
       import '../scripts/site.ts';
     </script>
